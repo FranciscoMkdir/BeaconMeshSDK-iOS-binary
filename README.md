@@ -1,0 +1,1 @@
+# BeaconMeshSDK-iOS-binary
